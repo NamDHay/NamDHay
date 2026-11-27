@@ -40,14 +40,6 @@ I am passionate about innovation in automation and committed to driving forward-
     &#8287;&#8287;&#8287;&#8287;&#8287;
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VSCode" title="VSCode" width="40" height="40"/>
     &#8287;&#8287;&#8287;&#8287;&#8287;
-<br />
-    <!-- Microcontroller -->
-    <img src="https://static-00.iconduck.com/assets.00/espressif-icon-2048x2048-z4owwfhw.png" alt="Espressif" title="Espressif" width="40" height="40"/>
-    &#8287;&#8287;&#8287;&#8287;&#8287;
-    <img src="https://blog.st.com/wp-content/uploads/Subbrand_STM32.gif" alt="STM32" title="STM32" width="40" height="40"/>
-    &#8287;&#8287;&#8287;&#8287;&#8287;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" title="Arduino" width="40" height="40"/>
-    &#8287;&#8287;&#8287;&#8287;&#8287;
 </p>
 
 ![Most Used Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=NamDHay&layout=compact&theme=rose_pine&show_icons=true)
